@@ -1,0 +1,33 @@
+body{
+    background-color: greenyellow;
+}
+h1{
+    background-color: blueviolet;
+    color: red;
+}
+p{
+    background-color: aqua;
+    color: blue;
+}
+img{
+    width: 100px ;
+    height: 100px ;
+}
+.medio{
+    background-color: yellow;
+    color: rgb(29, 17, 1);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.rojito{
+    background-color: red;
+    color: rgb(29, 17, 1);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.verdecito{
+    background-color: green;
+    color: rgb(29, 17, 1);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+#rosa{
+    background-color: pink;
+}
